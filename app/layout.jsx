@@ -1,8 +1,8 @@
 import { Inter, Sora } from 'next/font/google';
-import Script from 'next/script';
 import './globals.css';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import Analytics from '@/components/Analytics';
 
 // Self-hosted at build time, so the font files ship from this origin and
 // there is no render-blocking request to fonts.googleapis.com.
@@ -54,16 +54,7 @@ export default function RootLayout({ children }) {
         <main id="main">{children}</main>
         <Footer />
 
-        <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-YXW8W4E0SV"
-          strategy="afterInteractive"
-        />
-        <Script id="ga-init" strategy="afterInteractive">{`
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          gtag('config', 'G-YXW8W4E0SV');
-        `}</Script>
+        <Analytics />
       </body>
     </html>
   );

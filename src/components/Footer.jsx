@@ -38,7 +38,7 @@ export default function Footer() {
             <ul className="space-y-2.5">
               {explore.map((i) => (
                 <li key={i.href}>
-                  <Link href={i.href} className="text-sm text-ondark-muted no-underline hover:text-ondark hover:underline">
+                  <Link href={i.href} prefetch={false} className="text-sm text-ondark-muted no-underline hover:text-ondark hover:underline">
                     {i.label}
                   </Link>
                 </li>
@@ -52,7 +52,7 @@ export default function Footer() {
             <ul className="space-y-2.5">
               {legal.map((i) => (
                 <li key={i.href}>
-                  <Link href={i.href} className="text-sm text-ondark-muted no-underline hover:text-ondark hover:underline">
+                  <Link href={i.href} prefetch={false} className="text-sm text-ondark-muted no-underline hover:text-ondark hover:underline">
                     {i.label}
                   </Link>
                 </li>

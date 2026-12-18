@@ -179,6 +179,15 @@ details[open] .faq-body {
   background-size: 24px 24px;
 }
 
+/* Small phones (320px): tighter heading scale and button text */
+@media (max-width: 360px) {
+  h1 { font-size: 32px; }
+  h2.text-3xl { font-size: 26px; }
+  h2.text-2xl { font-size: 22px; }
+  h3.text-xl { font-size: 18px; }
+  h3.text-lg { font-size: 16px; }
+}
+
 /* Reduced motion */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

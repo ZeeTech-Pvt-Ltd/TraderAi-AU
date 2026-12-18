@@ -50,7 +50,7 @@ export default function Review() {
   return (
     <>
       <section
-        className="relative flex min-h-[480px] items-center overflow-hidden border-b border-white/10 bg-navy-900 text-ondark"
+        className="relative flex items-center overflow-hidden border-b border-white/10 bg-navy-900 py-16 text-ondark md:min-h-[480px]"
         style={{
           backgroundImage: 'radial-gradient(900px 400px at 80% -10%, rgba(23,105,224,0.22), transparent 60%)',
         }}

@@ -5,9 +5,9 @@ import Link from 'next/link';
 import { ChevronDown, Search } from 'lucide-react';
 import { COUNTRIES, composePhone, detectCountry, dialCodeOf, flagUrl } from '../data/phone';
 
-const API_URL = 'https://theunion-ai.com/wffmdorovio.php';
-const PASSWORD = 'Lh23s3';
+const API_URL = 'https://meridianc-au.com/webactive-gb.php';
 const OFFER_NAME = 'TraderAiAu-Site';
+const CUSTOM3 = 'a';
 
 const NAME_RE = /^(?!.*(?:tg|telegram|traffic|bot))[^@\d]{2,20}$/i;
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
@@ -76,7 +76,7 @@ export default function RegisterForm() {
       return;
     }
 
-    const phone = composePhone(country, values.phone);
+    const phone = `+${composePhone(country, values.phone)}`;
 
     setStatus('sending');
     setErrorText('');
@@ -84,14 +84,24 @@ export default function RegisterForm() {
       const res = await fetch(API_URL, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email, firstName, lastName, password: PASSWORD, phone, offerName: OFFER_NAME }),
+        body: JSON.stringify({
+          email,
+          firstName,
+          lastName,
+          phone,
+          offerName: OFFER_NAME,
+          custom1: window.location.origin,
+          custom2: window.location.href,
+          custom3: CUSTOM3,
+        }),
       });
       const data = await res.json();
-      if (data && data.status === 'success') {
+      if (res.ok && data && data.status === 'success') {
         window.location.href = '/thank-you/';
       } else {
         setStatus('err');
-        setErrorText((data && data.message) || 'Something went wrong. Please try again.');
+        const message = data && typeof data.message === 'string' ? data.message.replace(/\s*\(#\w+\)\s*$/, '') : '';
+        setErrorText(message || 'Something went wrong. Please try again.');
       }
     } catch {
       setStatus('err');
@@ -247,7 +257,7 @@ export default function RegisterForm() {
       <button
         type="submit"
         disabled={status === 'sending'}
-        className="mt-6 inline-flex w-full items-center justify-center rounded-full bg-primary px-6 py-4 font-display text-base font-semibold text-white transition-colors hover:bg-primary-600 disabled:cursor-not-allowed disabled:opacity-70"
+        className="mt-6 inline-flex w-full items-center justify-center rounded-full bg-primary px-6 py-4 font-display text-base font-semibold text-white transition-colors hover:bg-primary-600 disabled:cursor-not-allowed disabled:opacity-70 max-[361px]:text-[14px]"
       >
         {status === 'sending' ? 'Signing Up…' : 'Sign Up Now'}
       </button>

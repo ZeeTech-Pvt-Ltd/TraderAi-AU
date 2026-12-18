@@ -3,8 +3,8 @@ export default function HeroDashboard() {
     <img
       src="/assets/img/traderimg2.webp"
       alt="Trader AI market analysis and trading illustration"
-      width={640}
-      height={640}
+      width={632}
+      height={500}
       loading="eager"
       decoding="async"
       fetchPriority="high"

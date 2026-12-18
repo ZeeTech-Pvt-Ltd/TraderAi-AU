@@ -62,6 +62,7 @@ export default function Header() {
               <li key={item.key}>
                 <Link
                   href={item.href}
+                  prefetch={false}
                   aria-current={active === item.key ? 'page' : undefined}
                   className={`inline-flex items-center rounded-lg px-3 py-2 text-sm font-medium no-underline transition-colors ${
                     active === item.key
@@ -76,6 +77,7 @@ export default function Header() {
           </ul>
           <Link
             href="/register/"
+            prefetch={false}
             className="ml-2 inline-flex items-center justify-center whitespace-nowrap rounded-full bg-primary px-4 py-2 font-display text-sm font-semibold text-white no-underline transition-colors hover:bg-primary-600"
           >
             Get Started
@@ -102,6 +104,7 @@ export default function Header() {
                 <li key={item.key}>
                   <Link
                     href={item.href}
+                    prefetch={false}
                     onClick={() => setOpen(false)}
                     className={`block rounded-lg px-3 py-3 text-base font-medium no-underline ${
                       active === item.key
@@ -116,8 +119,9 @@ export default function Header() {
             </ul>
             <Link
               href="/register/"
+              prefetch={false}
               onClick={() => setOpen(false)}
-              className="mt-3 block rounded-full bg-primary px-5 py-3 text-center font-display text-base font-semibold text-white no-underline"
+              className="mt-3 block rounded-full bg-primary px-5 py-3 text-center font-display text-base font-semibold text-white no-underline max-[361px]:text-[14px]"
             >
               Get Started
             </Link>

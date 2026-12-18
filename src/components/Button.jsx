@@ -26,7 +26,7 @@ export default function Button({
   children,
   ...rest
 }) {
-  const cls = `inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full font-display font-semibold no-underline transition-all duration-150 hover:-translate-y-0.5 active:translate-y-0 ${variants[variant]} ${sizes[size]} ${className}`;
+  const cls = `inline-flex max-w-full items-center justify-center gap-2 rounded-full text-center font-display font-semibold no-underline transition-all duration-150 hover:-translate-y-0.5 active:translate-y-0 max-[361px]:text-[14px] ${variants[variant]} ${sizes[size]} ${className}`;
   const inner = (
     <>
       {children}

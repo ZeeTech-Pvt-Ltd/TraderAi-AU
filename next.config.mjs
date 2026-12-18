@@ -14,6 +14,11 @@ const nextConfig = {
   trailingSlash: true,
   images: { unoptimized: true },
   reactStrictMode: true,
+  experimental: {
+    // Tailwind output is small and the same on every route, so inlining it
+    // removes the render-blocking stylesheet request on first paint.
+    inlineCss: true,
+  },
 };
 
 export default nextConfig;

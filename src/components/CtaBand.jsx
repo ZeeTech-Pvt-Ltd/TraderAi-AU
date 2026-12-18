@@ -12,11 +12,11 @@ export default function CtaBand({ title, lead, primary = { label: 'Get Started',
       <h2 className="mx-auto max-w-[22ch] text-3xl text-ondark md:text-4xl">{title}</h2>
       {lead && <p className="mx-auto mt-4 max-w-[46ch] text-ondark-muted">{lead}</p>}
       <div className="mt-7 flex flex-wrap justify-center gap-3">
-        <Button href={primary.href} size="lg" icon>
+        <Button href={primary.href} target={primary.target} rel={primary.rel} size="lg" icon>
           {primary.label}
         </Button>
         {secondary && (
-          <Button href={secondary.href} variant="ghost-light" size="lg">
+          <Button href={secondary.href} target={secondary.target} rel={secondary.rel} variant="ghost-light" size="lg">
             {secondary.label}
           </Button>
         )}

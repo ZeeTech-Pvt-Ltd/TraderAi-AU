@@ -309,7 +309,7 @@ export default function Home() {
         }}
       >
         <Container>
-          <div className="grid items-center gap-12 py-16 md:py-24 lg:grid-cols-[1.05fr_0.95fr] lg:gap-14">
+          <div className="grid items-center gap-10 py-12 md:gap-12 md:py-24 lg:grid-cols-[1.05fr_0.95fr] lg:gap-14">
             <div>
               <h1 className="text-4xl font-bold text-ondark md:text-5xl lg:text-[3.35rem]">
                 Trade With a Clear Plan, Not a Gut Feeling
@@ -426,7 +426,13 @@ export default function Home() {
           </div>
           <Reveal>
             <div className="mt-9 text-center">
-              <Button href="/register/" size="lg" icon>
+              <Button
+                href="https://vectorai360.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                size="lg"
+                icon
+              >
                 Get Started With Trader AI
               </Button>
             </div>
@@ -617,7 +623,12 @@ export default function Home() {
           <CtaBand
             title="Ready to Trade With More Confidence?"
             lead="Join Trader AI and start receiving clear, explained trade ideas, with every decision left in your hands."
-            primary={{ label: 'Start Free Today', href: '/register/' }}
+            primary={{
+              label: 'Start Free Today',
+              href: 'https://vectorai360.com/',
+              target: '_blank',
+              rel: 'noopener noreferrer',
+            }}
           />
           <p className="mt-4 text-center text-sm text-ink-500">
             2-minute sign-up · No joining fee
