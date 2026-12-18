@@ -15,6 +15,7 @@ const nextConfig = {
   images: { unoptimized: true },
   reactStrictMode: true,
   experimental: {
+    agentUpgrade: 'security',
     // Tailwind output is small and the same on every route, so inlining it
     // removes the render-blocking stylesheet request on first paint.
     inlineCss: true,
