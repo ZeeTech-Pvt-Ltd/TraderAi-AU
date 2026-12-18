@@ -39,7 +39,7 @@ export default function Button({
     // else stays a plain anchor.
     if (href.startsWith('/') && !href.startsWith('//')) {
       return (
-        <Link href={href} className={cls} {...rest}>
+        <Link href={href} prefetch={false} className={cls} {...rest}>
           {inner}
         </Link>
       );

@@ -270,11 +270,11 @@ export default function RegisterForm() {
 
       <p className="mt-4 text-xs text-ink-500">
         By signing up, you agree to our{' '}
-        <Link href="/terms-and-conditions/" className="text-primary underline-offset-2">
+        <Link href="/terms-and-conditions/" prefetch={false} className="text-primary underline-offset-2">
           Terms And Conditions
         </Link>{' '}
         and{' '}
-        <Link href="/privacy-policy/" className="text-primary underline-offset-2">
+        <Link href="/privacy-policy/" prefetch={false} className="text-primary underline-offset-2">
           Privacy Policy
         </Link>
         .

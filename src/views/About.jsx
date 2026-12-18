@@ -232,7 +232,7 @@ export default function About() {
                   <strong className="text-ink-900">Trading involves risk.</strong> The value of
                   investments can go down as well as up, and you could lose the money you put in.
                   Trader AI provides information and analysis, not advice. Read our{' '}
-                  <Link href="/risk-disclaimer/" className="text-primary underline-offset-2">
+                  <Link href="/risk-disclaimer/" prefetch={false} className="text-primary underline-offset-2">
                     Risk Disclaimer
                   </Link>{' '}
                   and make sure the decision fits your own situation.
